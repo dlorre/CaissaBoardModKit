@@ -1,0 +1,22 @@
+# Ignore build and temp folders
+/Binaries/
+/Build/
+/Content/NewMod/
+/DerivedDataCache/
+/Intermediate/
+/Packaged/
+/Resources/
+/Saved/
+
+# Ignore Plugins build and temp folders
+/Plugins/**/Binaries
+/Plugins/**/Intermediate
+
+
+# Visual Studio
+.vs
+.vscode
+# Rider
+.idea
+
+/build.bat
